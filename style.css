@@ -1,0 +1,120 @@
+/* Hero section */
+.hero {
+    min-height: 100vh;
+    background: url('https://iated.org/iceri/img/iceri24-035.jpg') center center / cover no-repeat;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Overlay */
+.hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.4);
+    z-index: 1;
+}
+
+/* Contenu au-dessus de l'overlay */
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Carousel images */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Légendes */
+.carousel-caption {
+    bottom: 20px;
+    text-align: left;
+    background-color: rgba(0,0,0,0.5);
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.carousel-caption h5 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: 1rem;
+}
+
+/* Flèches */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/* Indicateurs */
+.carousel-indicators [data-bs-target] {
+    background-color: #0d6efd;
+}
+
+/* Boutons hero */
+.btn {
+    min-width: 150px;
+}
+
+/* Texte hero principal */
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.hero p.lead {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+    .carousel-caption h5 {
+        font-size: 1.2rem;
+    }
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+.logo {
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.logo i {
+    font-size: 1.8rem;
+    color: #ffdd57; /* jaune élégant */
+}
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: 600;
+}
+table th, table td {
+    text-align: center;
+}
+form label {
+    font-weight: 500;
+}
+
+
+
